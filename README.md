@@ -1,5 +1,5 @@
 # 🛒 E-Commerce Predictive Intelligence Platform  
-**Ongoing Project**
+
 
 ---
 
