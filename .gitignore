@@ -1,0 +1,55 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Data files (too large for GitHub)
+data/raw/*.xlsx
+data/raw/*.csv
+data/processed/*.csv
+*.db
+*.sqlite
+
+# Keep folder structure but ignore content
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model files (too large)
+models/*.pkl
+models/*.h5
+models/*.joblib
+models/*.keras
+
+# Keep folder structure
+!models/.gitkeep
+
+# Power BI files (large)
+dashboards/*.pbix
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment variables
+.env
+config.ini
+
+# Logs
+*.log
+logs/
